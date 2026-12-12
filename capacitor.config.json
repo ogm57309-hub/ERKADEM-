@@ -1,0 +1,6 @@
+{
+  "appId": "com.erkademi.ags",
+  "appName": "ERKADEMI",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
